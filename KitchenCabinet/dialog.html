@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: Arial; padding:10px">
+  <h3>Kitchen Cabinet</h3>
+
+  Width (mm):<br>
+  <input id="width" value="600"><br>
+
+  Height (mm):<br>
+  <input id="height" value="720"><br>
+
+  Depth (mm):<br>
+  <input id="depth" value="560"><br>
+
+  Thickness (mm):<br>
+  <input id="thickness" value="18"><br><br>
+
+  <button onclick="send()">Create</button>
+
+  <script>
+    function send(){
+      sketchup.create({
+        width: width.value,
+        height: height.value,
+        depth: depth.value,
+        thickness: thickness.value
+      });
+    }
+  </script>
+</body>
+</html>
